@@ -1,0 +1,10 @@
+# Trend Signal Launch Brief
+
+## Raw signals
+- Gemini CLI is an open-source AI agent for the terminal
+- HN discussion: MCP vs CLI token cost
+
+## Dominant themes
+- terminal-first AI agents (1)
+- token cost discipline (1)
+- MCP integration pressure (1)
